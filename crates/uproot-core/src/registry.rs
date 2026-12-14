@@ -226,7 +226,7 @@ mod tests {
         let key = RegLocation::new(Hive::Hkcu, "Software\\UprootTest_Registry");
         let _ = delete_key(&key);
         let (k, _) = root(Hive::Hkcu).create_subkey(&key.path).unwrap();
-        k.set_value("text", &"مرحبا").unwrap();
+        k.set_value("text", &"Δοκιμή").unwrap();
         k.set_value("number", &7u32).unwrap();
         k.set_raw_value(
             "expand",

@@ -251,7 +251,7 @@ mod tests {
     fn keeps_meaningful_symbols_and_scripts() {
         assert_eq!(normalize("Notepad++ (64-bit x64)"), "notepad++");
         assert_ne!(normalize("Notepad++"), normalize("Notepad"));
-        assert_eq!(normalize("برنامج تجربة 2.0"), "برنامجتجربة");
+        assert_eq!(normalize("Δοκιμή Ήχου 2.0"), "δοκιμήήχου");
     }
 
     #[test]

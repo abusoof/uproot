@@ -344,6 +344,6 @@ mod tests {
             Some("c:\\app\\drv.sys")
         );
         assert_eq!(mentioned_path("no path here"), None);
-        assert_eq!(mentioned_path("برنامج"), None);
+        assert_eq!(mentioned_path("Δοκιμή"), None);
     }
 }

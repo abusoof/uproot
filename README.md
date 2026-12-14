@@ -7,10 +7,11 @@
 **Uninstalls Windows programs completely, leftovers included.**
 
 The engine is native Rust that talks to Windows directly. The download is about 2 MB.
+The interface speaks English and Arabic.
 
 Free · open source · no ads · no account · no internet connection
 
-[**Download**](../../releases/latest) · [العربية](#العربية)
+[**Download**](../../releases/latest)
 
 <img src="docs/method-en.png" width="820" alt="Step 2 of 4: choosing between Standard, Deep and Eradicate">
 
@@ -71,43 +72,3 @@ Compare your download with `SHA256SUMS.txt` if you want to be sure.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Uproot is written in Rust with
 [Tauri](https://tauri.app), and released under the [MIT License](LICENSE).
-
----
-
-<div dir="rtl">
-
-## العربية
-
-**Uproot: أداة إزالة برامج ويندوز المبنية بلغة Rust.** تزيل البرامج بالكامل، مع كل ما تتركه وراءها.
-
-محرك البرنامج مكتوب بلغة Rust ويتعامل مع ويندوز مباشرة، وحجم التنزيل حوالي 2 MB. مجاني ومفتوح المصدر، بلا إعلانات ولا حساب ولا اتصال بالإنترنت.
-
-<img src="docs/method-ar.png" width="820" alt="الخطوة 2 من 4: الاختيار بين عادية وعميقة واقتلاع">
-
-### أربع خطوات
-
-1. **البرنامج:** اختره من القائمة، وفيها أيضًا البرامج المخفية وتطبيقات المتجر والبرامج التالفة.
-2. **الطريقة:** عادية أو عميقة أو اقتلاع.
-3. **المخلفات:** شاهد كل ما بقي من ملفات ومفاتيح ريجستري. لا يُحذف شيء قبل أن تؤكد.
-4. **النتيجة:** تراجع عن الحذف، أو حرّر المساحة نهائيًا.
-
-### يحل مشاكل كل يوم
-
-- **حذفت البرنامج من زمان؟** اكتب اسمه، ويبحث Uproot عما بقي منه.
-- **بداخله حفظ ألعاب أو مستندات أو مفضلات؟** ينبهك قبل أن يبدأ، ويترك ما يتعرف عليه في مكانه ويحذف الباقي.
-- **البرنامج ما زال مفتوحًا؟** يخبرك ويغلقه، حتى لا تفشل الإزالة في منتصفها.
-- **لا تعرف ما فائدة برنامج؟** يشرح لك بكلام بسيط الأجزاء التي تحتاجها برامجك أو جهازك.
-
-### لماذا تثق به؟
-
-- **نسخة احتياطية أولًا:** يبقى ما حُذف 30 يومًا ويمكنك استرجاعه بضغطة واحدة.
-- **ويندوز محمي:** يرفض Uproot حذف أي ملف أو مفتاح يحتاجه النظام.
-- **يظهر الشك:** ما قد يخص برنامجًا آخر يُعلَّم «غير مؤكد» ولا يُحدد مسبقًا.
-
-### أي ملف أنزّل؟
-
-في الغالب `x64-setup.exe` من [صفحة التنزيل](../../releases/latest). وإذا أردت نسخة بدون تثبيت فاختر `x64-portable.zip`.
-
-قد يقول ويندوز إن الناشر غير معروف، لأن الملفات غير موقعة رقميًا بعد.
-
-</div>

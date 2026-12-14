@@ -21,19 +21,3 @@ failed, and every removal could be undone. Not tried yet:
 - the setup on a computer without WebView2, which it then has to download
 
 Keep the backup turned on, and please report what goes wrong under *Issues*.
-
----
-
-الإصدار الأول. **أي ملف أحتاج؟** في الغالب `x64-setup.exe`. وإذا أردت نسخة بدون تثبيت
-فنزّل `x64-portable.zip` وفك ضغطه وشغّل `Uproot.exe`.
-
-قد يحذرك ويندوز من أن الناشر غير معروف، لأن الملفات غير موقعة رقميًا بعد.
-
-**ما الذي جُرّب؟** أزال محرك البرنامج 13 برنامجًا معروفًا داخل بيئة معزولة، منها Firefox وSteam
-وZoom وGIMP وVisual Studio Code، بلا أي فشل، ونجح التراجع فيها كلها. وما لم يُجرَّب بعد:
-
-- نسختا ARM و32-bit على جهاز حقيقي
-- إيقاف خدمة وهي تعمل، وإنشاء نقطة استعادة
-- التثبيت على جهاز بلا WebView2، إذ يحتاج المثبّت عندها إلى تنزيله
-
-اترك النسخ الاحتياطي مفعّلًا، وأخبرنا في *Issues* إذا واجهت مشكلة.
