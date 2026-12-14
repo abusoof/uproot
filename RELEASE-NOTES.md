@@ -20,4 +20,7 @@ failed, and every removal could be undone. Not tried yet:
 - stopping a service while it runs, and creating a restore point
 - the setup on a computer without WebView2, which it then has to download
 
-Keep the backup turned on, and please report what goes wrong under *Issues*.
+Backups are optional. They are on at first, so that a removal can be undone, and you
+can turn them off in step 2 or in the settings.
+
+Please report what goes wrong under *Issues*.

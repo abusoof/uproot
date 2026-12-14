@@ -11,7 +11,8 @@ follows, and what it does not protect against.
   folders, the folders of the user profile and registry containers. The check
   runs when the list is made and again right before each deletion, and it also
   looks at where links really lead.
-- **Backup first.** Every change is written to a journal before it happens.
+- **Backup first.** Every change is written to a journal before it happens. Keeping
+  the backup is optional: when it is turned off, it is deleted after the removal.
   Backups lie in `C:\ProgramData\Uproot`, which only administrators can change.
 - **The interface cannot name a path.** It only sends ids of items that the
   engine has found itself.

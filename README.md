@@ -45,7 +45,7 @@ Installer records, crash dumps and more.
 
 ## Why you can trust it
 
-- **Backup first.** Deleted items are kept for 30 days and can be restored with one click.
+- **A backup, if you want one.** Deleted items are kept for 30 days and can be restored with one click. This is optional: choose 7 or 90 days, free the space right away, or turn backups off.
 - **Windows is off limits.** Folders and registry keys that Windows needs are refused, whatever the search says.
 - **Doubt is shown.** Something that may belong to another program is marked *Uncertain* and never selected in advance.
 - **No internet connection.** No statistics, no update check.
