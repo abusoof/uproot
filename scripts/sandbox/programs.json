@@ -1,0 +1,16 @@
+[
+  { "id": "7zip.7zip", "name": "7-zip", "args": "" },
+  { "id": "VideoLAN.VLC", "name": "vlc", "args": "" },
+  { "id": "Notepad++.Notepad++", "name": "notepad++", "args": "" },
+  { "id": "RARLab.WinRAR", "name": "winrar", "args": "/S" },
+  { "id": "Mozilla.Firefox", "name": "mozilla firefox", "args": "/S" },
+  { "id": "Google.Chrome", "name": "google chrome", "args": "" },
+  { "id": "Discord.Discord", "name": "discord", "args": "-s" },
+  { "id": "Valve.Steam", "name": "steam", "args": "/S" },
+  { "id": "Zoom.Zoom", "name": "zoom", "args": "" },
+  { "id": "qBittorrent.qBittorrent", "name": "qbittorrent", "args": "/S" },
+  { "id": "OBSProject.OBSStudio", "name": "obs studio", "args": "/S" },
+  { "id": "Audacity.Audacity", "name": "audacity", "args": "" },
+  { "id": "GIMP.GIMP.3", "name": "gimp", "args": "/VERYSILENT /NORESTART /ALLUSERS" },
+  { "id": "Microsoft.VisualStudioCode", "name": "visual studio code", "args": "/VERYSILENT /NORESTART /MERGETASKS=!runcode" }
+]

@@ -1,0 +1,38 @@
+# Builds every version and publishes them as a release.
+#
+# Start it from the "Actions" tab: choose "Release", then "Run workflow".
+# The version number comes from Cargo.toml. The release is a draft at first: try its
+# files, then press "Publish" on it.
+
+name: Release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  id-token: write
+  attestations: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal
+      - run: cargo test --workspace --locked
+      - run: cargo install tauri-cli --version "^2" --locked
+      - run: ./scripts/build-release.ps1
+        shell: pwsh
+      # Proves that the files were built from this source code, here.
+      - uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: dist/Uproot-*
+      - name: Publish
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $version = [regex]::Match((Get-Content Cargo.toml -Raw), '(?m)^version = "([^"]+)"').Groups[1].Value
+          $files = Get-ChildItem dist -File | ForEach-Object FullName
+          gh release create "v$version" $files --title "Uproot $version" --notes-file RELEASE-NOTES.md --target $env:GITHUB_SHA --draft

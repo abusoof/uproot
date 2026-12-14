@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Uproot</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <header class="titlebar" data-tauri-drag-region>
+      <div class="brand" data-tauri-drag-region>
+        <svg class="logo" viewBox="0 0 1024 1024" aria-hidden="true">
+          <g class="logo-lines">
+            <path d="M512 824V330" />
+            <path d="M512 610C490 690 420 690 396 786" />
+            <path d="M512 610C534 690 604 690 628 786" />
+            <path d="M496 596C430 630 340 620 296 690" />
+            <path d="M528 596C594 630 684 620 728 690" />
+          </g>
+          <path class="logo-leaf" d="M512 420C512 300 420 216 284 216C284 344 376 420 512 420Z" />
+          <path class="logo-leaf" d="M512 366C512 262 594 190 716 190C716 300 634 366 512 366Z" />
+        </svg>
+        <span data-tauri-drag-region>Uproot</span>
+      </div>
+      <nav class="tools" id="tools">
+        <button class="icon-button" id="language"></button>
+        <button class="icon-button" id="backups"></button>
+        <button class="icon-button" id="settings"></button>
+      </nav>
+      <div class="window-buttons">
+        <button id="minimize"></button>
+        <button id="maximize"></button>
+        <button id="close" class="close"></button>
+      </div>
+    </header>
+
+    <main class="panel">
+      <div id="banner"></div>
+      <ol class="stepper" id="stepper"></ol>
+      <div class="page" id="page" tabindex="-1"></div>
+      <div class="page" id="overlay" tabindex="-1" hidden></div>
+      <footer class="actionbar" id="actionbar" hidden></footer>
+    </main>
+
+    <dialog id="dialog"></dialog>
+    <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+  </body>
+</html>
