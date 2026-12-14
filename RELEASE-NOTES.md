@@ -14,11 +14,11 @@ yet. `SHA256SUMS.txt` lets you check your download.
 
 **How well is it tested?** The engine removed 13 well-known programs inside Windows
 Sandbox, among them Firefox, Steam, Zoom, GIMP and Visual Studio Code. No removal
-failed, and every removal could be undone. Not tried yet:
+failed, and every removal could be undone. The x64 setup was tried on a fresh Windows
+that lacked WebView2, which it downloaded by itself. Not tried yet:
 
 - the ARM and 32-bit versions on a real computer
 - stopping a service while it runs, and creating a restore point
-- the setup on a computer without WebView2, which it then has to download
 
 Backups are optional. They are on at first, so that a removal can be undone, and you
 can turn them off in step 2 or in the settings.
