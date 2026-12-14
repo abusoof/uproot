@@ -2,9 +2,11 @@
 
 <img src="assets/icon.svg" width="96" alt="">
 
-# Uproot
+# Uproot: the Windows uninstaller built in Rust
 
 **Uninstalls Windows programs completely, leftovers included.**
+
+The engine is native Rust that talks to Windows directly. The download is about 2 MB.
 
 Free · open source · no ads · no account · no internet connection
 
@@ -76,7 +78,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Uproot is written in Rust with
 
 ## العربية
 
-**يزيل برامج ويندوز بالكامل، مع كل ما تتركه وراءها.** مجاني ومفتوح المصدر، بلا إعلانات ولا حساب ولا اتصال بالإنترنت.
+**Uproot: أداة إزالة برامج ويندوز المبنية بلغة Rust.** تزيل البرامج بالكامل، مع كل ما تتركه وراءها.
+
+محرك البرنامج مكتوب بلغة Rust ويتعامل مع ويندوز مباشرة، وحجم التنزيل حوالي 2 MB. مجاني ومفتوح المصدر، بلا إعلانات ولا حساب ولا اتصال بالإنترنت.
 
 <img src="docs/method-ar.png" width="820" alt="الخطوة 2 من 4: الاختيار بين عادية وعميقة واقتلاع">
 
